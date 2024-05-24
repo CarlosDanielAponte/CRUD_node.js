@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editar</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <h1>Editar Usuario</h1>
+    <form action="/edit/<%= user.id %>" method="post">
+      <label for="nombre">Nombre:</label>
+      <input
+        type="text"
+        id="nombre"
+        name="nombre"
+        value="<%= user.nombre %>"
+        required
+      />
+
+      <label for="apellido">Apellido:</label>
+      <input
+        type="text"
+        id="apellido"
+        name="apellido"
+        value="<%= user.apellido %>"
+        required
+      />
+
+      <button type="submit">Actualizar</button>
+    </form>
+  </body>
+</html>

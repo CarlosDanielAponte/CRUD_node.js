@@ -1,0 +1,11 @@
+# Dependencias (esta es la más pesada)
+node_modules/
+
+# Configuración local de VS Code
+.vscode/
+
+# Archivos de entorno/secretos (si llegaras a usar .env)
+.env
+
+# Logs y archivos temporales
+npm-debug.log*
